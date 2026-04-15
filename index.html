@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Password Suite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+   
+        <div class="card">
+    <div class="logo-wrapper">
+        <img src="file.svg" alt="HammerPass Logo" class="main-logo">
+    </div>
+        <h1>HammerPass</h1>
+        
+        <div class="section">
+            <button id="gen-btn">Generate Secure Password</button>
+            
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="password-field" 
+                    placeholder="Generate or enter password..." 
+                    oninput="evaluateStrength()"
+                >
+                <button onclick="copyToClipboard()">Copy</button>
+            </div>
+
+            <div class="meter-container">
+                <div id="strength-bar"></div>
+            </div>
+            <p id="strength-label">Strength: <span>None</span></p>
+        </div>
+
+        <div class="ai-box">
+            <h3>Gemini AI Analysis</h3>
+            <p id="ai-feedback">Waiting for input...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
